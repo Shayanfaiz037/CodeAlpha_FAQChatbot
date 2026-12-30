@@ -1,0 +1,43 @@
+
+[
+  {
+    "question": "What are the college office hours?",
+    "answer": "College offices are generally open from 9 AM to 5 PM on working days.",
+    "keywords": ["office", "timing", "hours"]
+  },
+  {
+    "question": "How can I check my attendance?",
+    "answer": "Log in to your college student portal and open the Attendance section.",
+    "keywords": ["attendance", "present", "absent", "portal"]
+  },
+  {
+    "question": "How do I pay my semester fees?",
+    "answer": "Log in to your college fee portal, select your semester and follow the payment instructions.",
+    "keywords": ["fees", "payment", "semester"]
+  },
+  {
+    "question": "How can I get my timetable?",
+    "answer": "Check your college student portal or contact your department office for the latest timetable.",
+    "keywords": ["timetable", "schedule", "classes"]
+  },
+  {
+    "question": "Where can I get my admit card?",
+    "answer": "Log in to your examination portal and download your admit card.",
+    "keywords": ["admit card", "exam", "hall ticket"]
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Click Forgot Password on the student portal login page and follow the instructions.",
+    "keywords": ["password", "reset", "login"]
+  },
+  {
+    "question": "How can I borrow a library book?",
+    "answer": "Visit your college library with your valid student ID and follow the book issue procedure.",
+    "keywords": ["library", "book", "borrow"]
+  },
+  {
+    "question": "How can I apply for leave?",
+    "answer": "Contact your faculty mentor and follow the official leave application process.",
+    "keywords": ["leave", "absence", "application"]
+  }
+]
